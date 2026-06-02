@@ -23,6 +23,11 @@ codegen.output.log
 mj-diagnostic-report.md
 .mj-install-state.json
 
+# Large model/cache files
+**/*.onnx
+**/.cache/
+apps/MJAPI/.cache/
+
 # OS files
 .DS_Store
 Thumbs.db
