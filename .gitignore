@@ -1,0 +1,28 @@
+# Environment files (contain sensitive credentials)
+.env
+.env.*
+apps/MJAPI/.env
+apps/MJExplorer/.env
+
+# Node modules
+node_modules/
+**/node_modules/
+
+# Build outputs
+dist/
+**/dist/
+build/
+**/build/
+
+# Logs
+*.log
+logs/
+codegen.output.log
+
+# Generated files
+mj-diagnostic-report.md
+.mj-install-state.json
+
+# OS files
+.DS_Store
+Thumbs.db
